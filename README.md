@@ -4,7 +4,7 @@
 
 **Health Data Scientist | 5+ years with Medicare/Medicaid claims | Bridging biostatistics and machine learning in healthcare**
 
-I'm a senior research scientist at **Mount Sinai Hospital** (Geriatrics & Palliative Care), where I work with large-scale CMS Medicare and Medicaid claims data to study aging, care utilization, and end-of-life outcomes.
+I'm a senior research scientist at **Mount Sinai Hospital**, Brookdale Department of Geriatrics & Palliative Medicine, where I work with large-scale CMS Medicare and Medicaid claims data to study aging, care utilization, and end-of-life outcomes.
 
 My work sits at the intersection of rigorous biostatistics and modern data science — and I'm actively expanding into machine learning methods for healthcare applications.
 
